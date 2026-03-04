@@ -4,6 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    transition: all 2s ease;
 }
 
 img {
@@ -31,10 +32,12 @@ a {
 
 .contenido {
     width: 100%;
+    position: relative;
+    margin-bottom: 200px;
 }
 
 .columna-principal {
-    width: 70%;
+    width: 100%;
 }
 
 .tarjeta {
@@ -47,17 +50,170 @@ a {
 .barra-lateral {
     background-color: #07fb79;
     padding: 1rem;
-    width: 30%;
+    width: 100%;
+    position: absolute;
+
 }
 
 .pie-de-pagina {
     background-color: #08d4ea;
     padding: 1rem;
+    max-width: 1280px;
     width: 100%;
     height: 200px;
+    position: fixed;
+    bottom: 0;
 }
 
 ul,
 ol {
     list-style: none;
+}
+
+
+@media (min-width: 768px) {
+
+    .encabezado {
+        background-color: #3728dd;
+        padding: 1rem;
+        width: 100%;
+        height: 200px;
+    }
+
+    .columna-principal {
+        width: 70%;
+    }
+
+    .tarjeta {
+        background-color: #5d7fdd;
+        padding: 1rem;
+        width: 100%;
+        height: 200px;
+
+    }
+
+    .barra-lateral {
+        background-color: #1b5eb0;
+        padding: 1rem;
+        width: 30%;
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+    .pie-de-pagina {
+        background-color: #74b8e8;
+        padding: 1rem;
+        width: 1280px;
+        height: 200px;
+        position: fixed;
+        bottom: 0;
+    }
+
+    .contenido aside {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .encabezado {
+        background-color: #58984d;
+        padding: 1rem;
+        width: 100%;
+        height: 200px;
+    }
+
+    .columna-principal {
+        width: 70%;
+    }
+
+    .tarjeta {
+        background-color: #49b370;
+        padding: 1rem;
+        width: 100%;
+        height: 200px;
+
+    }
+
+    .barra-lateral {
+        background-color: #bff6d0;
+        padding: 1rem;
+        width: 30%;
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+    .pie-de-pagina {
+        background-color: #2a5234;
+        padding: 1rem;
+        width: 1280px;
+        height: 200px;
+        position: fixed;
+        bottom: 0;
+    }
+
+    .contenido aside {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+}
+
+@media (min-width: 1440px) {
+
+    .encabezado {
+        background-color: #e12d81;
+        padding: 1rem;
+        width: 100%;
+        height: 200px;
+    }
+
+    .columna-principal {
+        width: 70%;
+    }
+
+    .tarjeta {
+        background-color: #e494c3;
+        padding: 1rem;
+        width: 100%;
+        height: 200px;
+
+    }
+
+    .barra-lateral {
+        background-color: #86214e;
+        padding: 1rem;
+        width: 30%;
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+    .pie-de-pagina {
+        background-color: #e65ae6;
+        padding: 1rem;
+        width: 1280px;
+        height: 200px;
+        position: fixed;
+        bottom: 0;
+    }
+
+    .contenido aside {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
 }

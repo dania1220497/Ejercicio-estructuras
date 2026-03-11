@@ -32,16 +32,12 @@ a {
 
 .contenido {
     width: 100%;
-}
-
-.contenido::after {
-    content: "";
-    display: block;
-    clear: both;
+    font-size: 0;
 }
 
 .columna-principal {
     width: 100%;
+    font-size: 1rem;
 }
 
 .tarjeta {
@@ -55,7 +51,7 @@ a {
     background-color: #07fb79;
     padding: 1rem;
     width: 100%;
-
+    font-size: 1rem;
 }
 
 .pie-de-pagina {
@@ -79,7 +75,8 @@ ol {
 
     .columna-principal {
         width: 70%;
-        float: left;
+        display: inline-block;
+        vertical-align: top;
     }
 
     .tarjeta {
@@ -90,7 +87,8 @@ ol {
         background-color: #1b5eb0;
         width: 30%;
         height: 600px;
-        float: right;
+        display: inline-block;
+        vertical-align: top;
     }
 
     .pie-de-pagina {

@@ -32,13 +32,11 @@ a {
 
 .contenido {
     width: 100%;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr;
 }
 
-.columna-principal {
-    width: 100%;
-}
+.columna-principal {}
 
 .tarjeta {
     background-color: #fac403;
@@ -50,7 +48,6 @@ a {
 .barra-lateral {
     background-color: #07fb79;
     padding: 1rem;
-    width: 100%;
 }
 
 .pie-de-pagina {
@@ -72,8 +69,8 @@ ol {
         background-color: #3728dd;
     }
 
-    .columna-principal {
-        width: 70%;
+    .contenido {
+        grid-template-columns: 70% 30%;
     }
 
     .tarjeta {
@@ -82,7 +79,6 @@ ol {
 
     .barra-lateral {
         background-color: #1b5eb0;
-        width: 30%;
         height: 600px;
     }
 

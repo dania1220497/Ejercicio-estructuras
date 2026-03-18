@@ -12,6 +12,11 @@ img {
     display: block;
 }
 
+.row {
+    margin-right: 0;
+    margin-left: 0;
+}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -32,12 +37,6 @@ a {
 
 .contenido {
     width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-}
-
-.columna-principal {
-    width: 100%;
 }
 
 .tarjeta {
@@ -50,7 +49,6 @@ a {
 .barra-lateral {
     background-color: #07fb79;
     padding: 1rem;
-    width: 100%;
 }
 
 .pie-de-pagina {
@@ -72,18 +70,17 @@ ol {
         background-color: #3728dd;
     }
 
-    .columna-principal {
-        width: 70%;
-    }
-
     .tarjeta {
         background-color: #5d7fdd;
     }
 
     .barra-lateral {
         background-color: #1b5eb0;
-        width: 30%;
         height: 600px;
+    }
+
+    .columna-principal {
+        padding-right: .5rem;
     }
 
     .pie-de-pagina {
